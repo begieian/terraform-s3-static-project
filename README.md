@@ -1,1 +1,1 @@
-Initial Setup
+This is a Static Website that is hosted in S3 with Cloudfront and created using Terraform
