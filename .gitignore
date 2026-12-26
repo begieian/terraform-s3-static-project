@@ -1,0 +1,16 @@
+# Terraform
+**/.terraform/
+*.tfstate
+*.tfstate.*
+tfplan
+*.tfplan
+crash.log
+*.auto.tfvars
+backend.hcl
+
+# Do commit .terraform.lock.hcl
+
+# OS / editor junk
+.DS_Store
+Thumbs.db
+desktop.ini
