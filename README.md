@@ -2,8 +2,6 @@
 
 A static website served from a **private S3 bucket** through **CloudFront**, provisioned entirely with Terraform. State is stored remotely in S3 with native locking.
 
-Live demo: [your CloudFront URL, or "taken down to avoid costs"]
-
 ## Architecture
 
 ```
