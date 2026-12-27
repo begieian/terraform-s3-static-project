@@ -95,7 +95,7 @@ terraform destroy
 - **Private bucket + 403s:** CloudFront has no list permission, so S3 returns 403 (not 404) for missing files. The distribution maps both 403 and 404 to a custom 404 page.
 - **Default root object:** without `default_root_object = "index.html"`, the bare URL returns AccessDenied.
 - **Versioned buckets:** `aws s3 rm --recursive` only adds delete markers. Deleting a versioned bucket means deleting every version, which is why `force_destroy = true` is set for this learning project.
-- **Typo** Always double check or triple check for the typo.
+- **Typo:** Always double check or triple check for the typo.
 
 ## Cost
 
