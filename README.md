@@ -1,4 +1,3 @@
-<<<<<<< HEAD
 # Static Website on AWS: S3 + CloudFront with Terraform
 
 A static website served from a **private S3 bucket** through **CloudFront**, provisioned entirely with Terraform. State is stored remotely in S3 with native locking.
@@ -101,6 +100,4 @@ terraform destroy
 ## Cost
 
 A low-traffic site costs cents per month. I destroy the stack when I'm not using it.
-=======
-test
->>>>>>> refs/remotes/origin/main
+
