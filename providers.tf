@@ -1,10 +1,8 @@
-terraform {
-  required_version = ">= 1.11"
+provider "aws" {
+  region = var.aws_region
 
-  required_providers {
-    aws = {
-      source = "hashicorp/aws"
-      version = "~> 6.0"
-    }
+  # Tags every resource that supports tags, so you don't repeat them everywhere
+  default_tags {
+    tags = local.common_tags
   }
 }
